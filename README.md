@@ -7,6 +7,8 @@ To design and model a Plummer Block using Autodesk Fusion 360 and study its cons
 Name : THULASI J
 
 Reg No: 212224250020
+
+
 **2. SOFTWARE REQUIRED:**
 
 - Autodesk Fusion 360
